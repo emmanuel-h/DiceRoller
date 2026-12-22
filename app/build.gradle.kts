@@ -26,7 +26,9 @@ val hasSigningConfig = listOf(
 android {
     namespace = "fr.mandarine.diceroller"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 1
+        }
     }
 
     defaultConfig {
